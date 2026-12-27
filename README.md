@@ -1,6 +1,8 @@
 # Coffee Made Well Sales Analysis 
+Dashboard View #1: 
 ![Dashboard View #1](visuals/Dashboard_view_1.png)
 
+Dashboard View #2: 
 ![Dashboard View #1](visuals/Dashboard_view_2.png)
 ## Executive Summary
 Coffee Made Well is evaluating opportunities to increase revenue during the second half of the year. Across its three New York City locations, the business generated approximately \$698,812 in revenue during the six-month period analyzed.
