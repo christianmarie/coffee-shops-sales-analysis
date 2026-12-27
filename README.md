@@ -85,7 +85,7 @@ Collectively, these methods supported the identification of commercial growth op
 
 ## Strategic Recommendations
 
-**1. Bundle Deals:** There is an opportunity to bundle the most popular beverage with the most popular bakery item. For the analysis, we used the average cost of a regular-sized Gourmet Brewed Coffee at \$2.75 and the average cost of all available scones at \$3.53. If ordered together, the total is \$6.28.
+**1. Bundle Deals:** There is an opportunity to bundle the most popular beverage with the most popular bakery item. For the analysis, we used the average selling price of a regular-sized Gourmet Brewed Coffee at \$2.75 and the average selling price of all available scones at \$3.53. If ordered together, the total is \$6.28.
 
 We recommend that the business offer the bundle at a 15% discount or \$5.30. Currently, an average of 6,072 orders are purchased separately. We believe the bundle would appeal to both current and new customers. Marketing efforts should aim to attract at least 25% of new orders, or 1,518 additional sales, across all three locations. If successful, Coffee Made Well could generate about \$40,545.34  in additional revenue, a \$2,385.02  increase. 
 
@@ -97,7 +97,7 @@ Hosting a live band for at least 1 day each month, for a minimum of 3 hours, can
 
 The baseline goal for this initiative is the average daily revenue for the weekday in the month of June, which is \$7,955.63. Saturday's current daily average revenue for June is \$7,309.55. 
 
-**3. Artisan Beer & Wine Product Expansion:** The business generates the most sales between 7 AM and 10 AM, and serves an average of 8,503 customers between 11 AM and 7 PM daily. Expanding the product line to include artisan wine and beer could help the business generate additional revenue during the 4 PM to 8 PM hours. Additionally, this would help the business attract a new customer segment that may prefer to work or study late or want to socialize in a setting similar to coffee shops.
+**3. Artisan Beer & Wine Product Expansion:** The business generates the most sales between 7 AM and 10 AM and, on average, 8,503 orders between 11 AM and 7 PM daily [Jan - Jun 2023]. Expanding the product line to include artisan wine and beer could help the business generate additional revenue during the 4 PM to 8 PM hours. Additionally, this would help the business attract a new customer segment that may prefer to work or study late or want to socialize in a setting similar to coffee shops.
 
 Obtaining a liquor license to support all days of operation (Monday - Sunday) will require an On-Premise Beer & Wine Permit, which averages around \$2,500 upfront (\$300 filing fee + \$2,200 2-year permit). The annual insurance for a low-alcohol cafe where alcohol accounts for <20% of sales and the location closes by 8 PM is \$1,000–\$3,500.
 
