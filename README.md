@@ -3,7 +3,7 @@ Dashboard View #1:
 ![Dashboard View #1](visuals/Dashboard_view_1.png)
 
 Dashboard View #2: 
-![Dashboard View #1](visuals/Dashboard_view_2.png)
+![Dashboard View #2](visuals/Dashboard_view_2.png)
 ## Executive Summary
 Coffee Made Well is evaluating opportunities to increase revenue during the second half of the year. Across its three New York City locations, the business generated approximately \$698,812 in revenue during the six-month period analyzed.
 
@@ -13,7 +13,7 @@ The analysis identified three potential revenue-generating opportunities based o
 2. Pilot Saturday events through community and commercial partnerships to stimulate customer demand.
 3. Assess the feasibility of introducing artisan beer and wine to diversify revenue and attract new customer segments during evening hours.
 
-While the findings support further exploration of these opportunities, additional cost, customer, and competitor data is necessary to evaluate their financial viability. The next phase should prioritize assessing profitability, validating demand, and determining the resources required for implementation.
+While the findings support further exploration of these opportunities, additional data on costs, customers, and competitors are necessary to evaluate their financial viability. The next phase should prioritize assessing profitability, validating demand, and determining the resources required for implementation.
 
 ## Business Context & Objective
 Coffee Made Well has three store locations (Hell’s Kitchen, Lower Manhattan, and Astoria), and they need to understand their revenue, day-to-day performance, and the opportunities to drive more revenue in the second half of the year.
@@ -73,13 +73,13 @@ Collectively, these methods supported the identification of commercial growth op
 
 ## Key Findings
 
-1.  1. The top 10 products account for 78.96% of total revenue generated between January and June. There is an opportunity to eliminate products that are not generating revenue to reduce costs.
+1.  1. The top 10 products account for 78.96% of total revenue generated between January and June 2023. There is an opportunity to eliminate products that are not generating revenue to reduce costs.
 
 
 ![Top 10 Product Types](visuals/top_10_product_types.png)
 
 
-2. 1. Coffee Made Well receives the most orders between 7 AM and 10 AM, then experiences a significant drop-off at 11 AM. 11 AM - 2 PM is typically the lunch hour. However, we maintain a steady flow from 11 AM to 7 PM, then another significant drop at 8 PM.
+2. Coffee Made Well receives the most orders between 7 AM and 10 AM, then experiences a significant drop-off at 11 AM. 11 AM - 2 PM is typically the lunch hour. However, we maintain a steady flow from 11 AM to 7 PM, then another significant drop at 8 PM.
 
 ![Quantities by Hour](visuals/total_quantities_sold_hour.png)
 
@@ -87,22 +87,22 @@ Collectively, these methods supported the identification of commercial growth op
 
 **1. Bundle Deals:** There is an opportunity to bundle the most popular beverage with the most popular bakery item. For the analysis, we used the average cost of a regular-sized Gourmet Brewed Coffee at \$2.75 and the average cost of all available scones at \$3.53. If ordered together, the total is \$6.28.
 
-We recommend that the business offer the bundle at a 15% discount or \$5.30. Currently, an average of 6,072 customers purchase these items separately. We believe the bundle would appeal to both current and new customers. Marketing efforts should plan to attract at least 25% of new customers or 1,518 additional sales across all three locations. If successful, Coffee Made Well could generate about \$40,545.34  in additional revenue, a \$2,385.02  increase. 
+We recommend that the business offer the bundle at a 15% discount or \$5.30. Currently, an average of 6,072 orders are purchased separately. We believe the bundle would appeal to both current and new customers. Marketing efforts should aim to attract at least 25% of new orders, or 1,518 additional sales, across all three locations. If successful, Coffee Made Well could generate about \$40,545.34  in additional revenue, a \$2,385.02  increase. 
 
-**2. Saturday Events:** There is an opportunity to identify events on Saturday through partnerships to generate additional revenues and attract customers to store locations outside of the weekday time frame. Introducing book tours, live bands, or community events can attract new and existing customers, especially those in the area.
+**2. Saturday Events:** There is an opportunity to identify Saturday events through partnerships to generate additional revenue and orders to store locations outside of the weekday time frame. Introducing book tours, live bands, or community events can attract new and existing customers, especially those in the area.
 
 Hosting Book events will not require any additional expenses beyond operating costs, whereas community events may include a donation component that could affect the total cost.
 
-Hosting a live band for at least 1 day each month, for a minimum of 3 hours, can cost a flat fee of \$150–\$ 600. If assessing the cumulative average of revenue generated on Saturdays across all locations, the total is \$5,383.03. However, if only assessing June, the average increases to \$7,605.70. The cost at the maximum when hosting a band is 8% of daily revenue, excluding any additional new sales.
+Hosting a live band for at least 1 day each month, for a minimum of 3 hours, can cost a flat fee of \$150–\$ 600. If assessing the cumulative average of revenue generated on Saturdays across all locations, the total is \$5,383.03. However, if only assessing June, the average increases to \$7,605.70. The maximum cost when hosting a band is 8% of daily revenue, excluding any additional new sales.
 
-The baseline goal for this initiative is the average daily revenue for the weekday in the month of June which is  \$7,955.63 Saturday's current daily average revenue for June is \$7,309.55. 
+The baseline goal for this initiative is the average daily revenue for the weekday in the month of June, which is \$7,955.63. Saturday's current daily average revenue for June is \$7,309.55. 
 
 **3. Artisan Beer & Wine Product Expansion:** The business generates the most sales between 7 AM and 10 AM, and serves an average of 8,503 customers between 11 AM and 7 PM daily. Expanding the product line to include artisan wine and beer could help the business generate additional revenue during the 4 PM to 8 PM hours. Additionally, this would help the business attract a new customer segment that may prefer to work or study late or want to socialize in a setting similar to coffee shops.
 
 Obtaining a liquor license to support all days of operation (Monday - Sunday) will require an On-Premise Beer & Wine Permit, which averages around \$2,500 upfront (\$300 filing fee + \$2,200 2-year permit). The annual insurance for a low-alcohol cafe where alcohol accounts for <20% of sales and the location closes by 8 PM is \$1,000–\$3,500.
 
 ## Limitations & Next Steps
-This data source only included revenue insights, so there are cost assumptions that are not understood and may impact this analysis. Therefore, the focus is solely on revenue generation and not profit. Information about fixed and variable costs can help ensure predictions actually allow the business to be profitable.
+This data source included only revenue insights, so some cost assumptions are not understood and may affect this analysis. Therefore, the focus is solely on revenue generation and not profit. Information about fixed and variable costs can help ensure predictions actually allow the business to be profitable.
 
 There is no information about the customer, such as age, salary, or purchase frequency, which will affect the validity of the analysis. It cannot be assumed that all transaction IDs correspond to unique customers. Without that data, it is challenging to understand the frequency of repeat customers and their purchasing trends. This would help determine product recommendations.
 
